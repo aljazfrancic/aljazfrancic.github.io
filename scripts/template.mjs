@@ -360,7 +360,7 @@ ${site.education.degrees
         <div class="featured">
 ${featured
   .map(
-    (project) => `          <a href="${esc(project.url)}" class="card" rel="noopener noreferrer" target="_blank">
+    (project) => `          <a href="${esc(t(project.url))}" class="card" rel="noopener noreferrer" target="_blank">
             <img class="card__img" src="${root}${v(`assets/projects/${project.image}`)}" alt="" width="720" height="405" loading="lazy" decoding="async">
             <h3 class="card__title">${esc(project.title)}</h3>
             <p class="card__desc">${esc(t(project.description))}</p>
@@ -375,7 +375,7 @@ ${featured
 ${more
   .map(
     (project) => `          <li>${away(
-      project.url,
+      t(project.url),
       `
             <img class="more__img" src="${root}${v(`assets/projects/${project.image}`)}" alt="" width="264" height="176" loading="lazy" decoding="async">
             <span class="more__title">${esc(project.title)}</span>

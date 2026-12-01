@@ -12,7 +12,7 @@
 
 # Last change to the content, for search engines (the sitemap and the structured data). Its
 # year is also the one in the footer's ©.
-updated = 2026-11-11
+updated = 2026-12-01
 
 [person]
 name = "Aljaž Frančič"
@@ -69,8 +69,8 @@ text.sl = "Ideje pripeljem vse do delujočih sistemov in vem, kaj izpustiti. Pri
 title = { en = "Independent Researcher and Developer", sl = "Samostojni raziskovalec in razvijalec" }
 org.en = "Machine learning, mechanistic interpretability & software"
 org.sl = "Strojno učenje, mehanistična interpretabilnost in razvoj programske opreme"
-text.en = "Ran a pre-registered study of cross-layer dynamics in transformer factual recall across six language models, on consumer hardware. Studied grokking in electromyography gesture classifiers. Shipped a Magic: The Gathering cEDH deck-comparison web app, an LLM extraction cascade and other projects."
-text.sl = "Izvedel sem vnaprej registrirano študijo medslojne dinamike pri priklicu dejstev v transformerjih na šestih jezikovnih modelih, v celoti na potrošniški strojni opremi. Proučil sem pojav grokking v klasifikatorjih kretenj iz elektromiografskih podatkov. Razvil sem spletno aplikacijo za primerjavo kupčkov igre Magic: The Gathering v formatu cEDH, kaskado za izločanje podatkov z LLM in druge projekte."
+text.en = "Ran a pre-registered study of cross-layer dynamics in transformer factual recall across six language models, on consumer hardware. Studied grokking in electromyography gesture classifiers. Shipped a Magic: The Gathering cEDH deck-comparison web app, a website for a Maribor game store, an LLM extraction cascade and other projects."
+text.sl = "Izvedel sem vnaprej registrirano študijo medslojne dinamike pri priklicu dejstev v transformerjih na šestih jezikovnih modelih, v celoti na potrošniški strojni opremi. Proučil sem pojav grokking v klasifikatorjih kretenj iz elektromiografskih podatkov. Razvil sem spletno aplikacijo za primerjavo kupčkov igre Magic: The Gathering v formatu cEDH, spletno stran mariborske trgovine z igrami, kaskado za izločanje podatkov z LLM in druge projekte."
 from = "2026-01"
 
   [[experience.refs]]
@@ -80,6 +80,11 @@ from = "2026-01"
   [[experience.refs]]
   label = { en = "Web app", sl = "Spletna aplikacija" }
   links = "[edh-deck-diff](https://edh-deck-diff.onrender.com/)"
+
+  [[experience.refs]]
+  label = { en = "Website", sl = "Spletna stran" }
+  links.en = "[mana-oaza.com](https://mana-oaza.com/en/)"
+  links.sl = "[mana-oaza.com](https://mana-oaza.com/)"
 
   [[experience.refs]]
   label = { en = "Code", sl = "Koda" }
@@ -149,8 +154,9 @@ year = 2015
 
 # Projects, ordered by how impressive they are, except that openDAQ leads. The first
 # four are the large cards; the rest make the compact list. Previews are SVGs in assets/projects/,
-# drawn in the site's dark palette. `languages` are the programming languages; `live` marks a
-# demo, `status` a pulsing badge.
+# drawn in the site's dark palette (openDAQ, edh-deck-diff and mana-oaza in their own colours).
+# `languages` are the programming languages; `live` marks a demo, `status` a pulsing badge. A
+# `url` can be a pair when the project has a page in each language.
 
 [[projects]]
 title = "openDAQ"
@@ -181,13 +187,13 @@ tags = ["Web app"]
 status = "Public beta"
 
 [[projects]]
-title = "funding-extract"
-url = "https://github.com/aljazfrancic/funding-extract"
-image = "funding-extract.svg"
-description.en = "Where does an LLM actually belong in a web-scale extraction pipeline? A rules → classifier → LLM cascade over funding-round news, with a hard grounding gate and evals."
-description.sl = "Kam v cevovodu za izločanje podatkov s spleta v resnici sodi LLM? Kaskada pravila → klasifikator → LLM nad novicami o investicijskih krogih, s strogim preverjanjem ujemanja z virom in evalvacijami."
-languages = ["Python"]
-tags = ["Machine learning", "LLM"]
+title = "mana-oaza"
+url = { en = "https://mana-oaza.com/en/", sl = "https://mana-oaza.com/" }
+image = "mana-oaza.svg"
+description.en = "Website of Mana Oaza, a trading card and tabletop game store in Maribor: the event calendar, opening hours and directions, in an illustrated oasis where night falls when the sun sets over the store."
+description.sl = "Spletna stran trgovine z zbirateljskimi kartami in namiznimi igrami Mana Oaza v Mariboru: koledar dogodkov, delovni čas in pot do trgovine, v ilustrirani oazi, kjer se znoči, ko nad trgovino zaide sonce."
+languages = ["Python", "JavaScript"]
+tags = ["Website"]
 
 [[projects]]
 title = "myo-keras"
@@ -197,6 +203,15 @@ description.en = "Electromyography gesture classification on Myo armband data, p
 description.sl = "Razvrščanje kretenj iz elektromiografskih podatkov zapestnice Myo in poglobljena raziskava, kako doseči grokking na resničnem fiziološkem signalu."
 languages = ["Python"]
 tags = ["Machine learning", "Electromyography"]
+
+[[projects]]
+title = "funding-extract"
+url = "https://github.com/aljazfrancic/funding-extract"
+image = "funding-extract.svg"
+description.en = "Where does an LLM actually belong in a web-scale extraction pipeline? A rules → classifier → LLM cascade over funding-round news, with a hard grounding gate and evals."
+description.sl = "Kam v cevovodu za izločanje podatkov s spleta v resnici sodi LLM? Kaskada pravila → klasifikator → LLM nad novicami o investicijskih krogih, s strogim preverjanjem ujemanja z virom in evalvacijami."
+languages = ["Python"]
+tags = ["Machine learning", "LLM"]
 
 [[projects]]
 title = "churn"
@@ -348,3 +363,4 @@ licenses = ["https://opensource.org/license/mit", "https://creativecommons.org/l
 "Signal processing" = "Obdelava signalov"
 "Software engineering" = "Programsko inženirstvo"
 "Web app" = "Spletna aplikacija"
+"Website" = "Spletna stran"
