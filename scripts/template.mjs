@@ -90,7 +90,10 @@ export const page = (site, lang) => {
   const url = SITE + L.dir;
   const { person, meta, words } = site;
   const role = t(person.role);
-  const title = `${person.name} · ${role}`;
+  // The name alone. The site's name (WebSite, og:site_name) is the same name, and Google cuts a
+  // title's site-name part as boilerplate: "Aljaž Frančič · Inženir in raziskovalec" came out as
+  // "Inženir in raziskovalec". The role stays in the description and the structured data.
+  const title = person.name;
   const updated = site.updated.toISOString();
   const year = updated.slice(0, 4);
   const shareImage = SITE + v(t(meta.share_image));
