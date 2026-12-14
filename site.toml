@@ -219,7 +219,7 @@ image = "ev3-myo.svg"
 description.en = "Master’s thesis code: a LEGO Mindstorms EV3 TRACK3R robot driven by hand gestures, read by a Myo armband and recognised by a neural network."
 description.sl = "Koda magistrskega dela: krmiljenje robota LEGO Mindstorms EV3 TRACK3R s kretnjami roke, ki jih zajame zapestnica Myo in prepozna nevronska mreža."
 languages = ["Java", "Python"]
-tags = ["Machine learning", "Electromyography", "LEGO"]
+tags = ["Machine learning", "Electromyography", "Robotics", "LEGO"]
 
 [[projects]]
 title = "myo-keras"
@@ -347,6 +347,7 @@ licenses = ["https://opensource.org/license/mit", "https://creativecommons.org/l
 "PyTorch" = "PyTorch"
 "RAG" = "RAG"
 "Retrieval-augmented generation" = "Generiranje, obogateno s pridobivanjem"
+"Robotics" = "Robotika"
 "SDK" = "SDK"
 "Signal processing" = "Obdelava signalov"
 "Software engineering" = "Programsko inženirstvo"
