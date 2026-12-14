@@ -213,13 +213,13 @@ languages = ["Python"]
 tags = ["Machine learning", "Electromyography", "Dataset"]
 
 [[projects]]
-title = "local-rag"
-url = "https://github.com/aljazfrancic/local-rag"
-image = "local-rag.svg"
-description.en = "Local RAG pipeline over Slovenian documents: Ollama + ChromaDB, zero frameworks. Every step explicit and readable."
-description.sl = "Lokalni cevovod RAG nad slovenskimi dokumenti: Ollama + ChromaDB, brez ogrodij. Vsak korak je ekspliciten in berljiv."
-languages = ["Python"]
-tags = ["Machine learning", "LLM", "RAG"]
+title = "ev3-myo"
+url = "https://github.com/aljazfrancic/ev3-myo"
+image = "ev3-myo.svg"
+description.en = "Master’s thesis code: a LEGO Mindstorms EV3 TRACK3R robot driven by hand gestures, read by a Myo armband and recognised by a neural network."
+description.sl = "Koda magistrskega dela: krmiljenje robota LEGO Mindstorms EV3 TRACK3R s kretnjami roke, ki jih zajame zapestnica Myo in prepozna nevronska mreža."
+languages = ["Java", "Python"]
+tags = ["Machine learning", "Electromyography", "LEGO"]
 
 [[projects]]
 title = "myo-keras"
@@ -229,6 +229,15 @@ description.en = "Electromyography gesture classification on Myo armband data, p
 description.sl = "Razvrščanje kretenj iz elektromiografskih podatkov zapestnice Myo in poglobljena raziskava, kako doseči grokking na resničnem fiziološkem signalu."
 languages = ["Python"]
 tags = ["Machine learning", "Electromyography"]
+
+[[projects]]
+title = "local-rag"
+url = "https://github.com/aljazfrancic/local-rag"
+image = "local-rag.svg"
+description.en = "Local RAG pipeline over Slovenian documents: Ollama + ChromaDB, zero frameworks. Every step explicit and readable."
+description.sl = "Lokalni cevovod RAG nad slovenskimi dokumenti: Ollama + ChromaDB, brez ogrodij. Vsak korak je ekspliciten in berljiv."
+languages = ["Python"]
+tags = ["Machine learning", "LLM", "RAG"]
 
 [[projects]]
 title = "funding-extract"
@@ -292,15 +301,6 @@ description.en = "Discord bot that pulls close prices for crypto and stocks and 
 description.sl = "Discord bot, ki pridobi zaključne cene kriptovalut in delnic ter jih prikaže na grafu za zadnjih N dni."
 languages = ["Python"]
 tags = ["Live charts"]
-
-[[projects]]
-title = "ev3-myo"
-url = "https://github.com/aljazfrancic/ev3-myo"
-image = "ev3-myo.svg"
-description.en = "LEGO Mindstorms EV3 TRACK3R control using the Myo armband and a neural network for gesture recognition."
-description.sl = "Krmiljenje robota LEGO Mindstorms EV3 TRACK3R z zapestnico Myo in nevronsko mrežo za prepoznavo kretenj."
-languages = ["Java", "Python"]
-tags = ["Machine learning", "Electromyography", "LEGO"]
 
 # The delta-stream paper and its code, described for search engines (structured data only; the
 # page links the paper from Experience).
