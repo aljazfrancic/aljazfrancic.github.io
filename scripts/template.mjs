@@ -327,14 +327,14 @@ ${["about", "experience", "education", "projects"].map((id) => `          <li><a
         <h2>${esc(t(words.experience))}</h2>
 ${site.experience
   .map(
-    (job) => `        <article class="entry">
+    (job) => `        <article class="entry${job.text ? "" : " entry--compact"}">
           <div class="entry__body">
             <h3 class="entry__title">${esc(t(job.title))}</h3>
-            <p class="entry__org">${rich(t(job.org))}</p>
-            <p>${rich(t(job.text))}</p>
+            <p class="entry__org">${rich(t(job.org))}</p>${job.text ? `
+            <p>${rich(t(job.text))}</p>` : ""}${job.refs ? `
             <dl class="refs">
-${(job.refs ?? []).map((ref) => `              <dt>${esc(t(ref.label))}</dt><dd>${ref.work ? work(ref.work) : rich(t(ref.links))}</dd>`).join("\n")}
-            </dl>
+${job.refs.map((ref) => `              <dt>${esc(t(ref.label))}</dt><dd>${ref.work ? work(ref.work) : rich(t(ref.links))}</dd>`).join("\n")}
+            </dl>` : ""}
           </div>
           <p class="entry__when">${span(job)}</p>
         </article>`,

@@ -63,7 +63,8 @@ text.sl = "Ideje pripeljem vse do delujočih sistemov in vem, kaj izpustiti. Pri
 
 # Newest first. `from` and `to` are year-month; without `to`, it runs to the present. Each
 # reference (refs) has a label and either a work (a paper's title, shown in italics, with the
-# language it is written in) or links.
+# language it is written in) or links. An entry without a text is a small one: its title and the
+# line under it.
 
 [[experience]]
 title = { en = "Independent Researcher and Developer", sl = "Samostojni raziskovalec in razvijalec" }
@@ -107,6 +108,13 @@ to = "2026-01"
   [[experience.refs]]
   label = { en = "Code", sl = "Koda" }
   links = "[openDAQ](https://github.com/openDAQ/openDAQ)"
+
+[[experience]]
+title = { en = "PhD Thesis", sl = "Doktorska disertacija" }
+org.en = "Writing and defence, [University of Maribor](https://www.um.si/en/)"
+org.sl = "Pisanje in zagovor, [Univerza v Mariboru](https://www.um.si/)"
+from = "2022-10"
+to = "2023-10"
 
 [[experience]]
 title = { en = "Young Researcher, Teaching Assistant", sl = "Mladi raziskovalec, asistent" }
