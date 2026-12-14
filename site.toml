@@ -170,8 +170,8 @@ year = 2015
 title = "mana-oaza"
 url = { en = "https://mana-oaza.com/en/", sl = "https://mana-oaza.com/" }
 image = "mana-oaza.svg"
-description.en = "Website of Mana Oaza, a trading card and tabletop game store in Maribor: the event calendar, opening hours and directions, in an illustrated oasis where night falls when the sun sets over the store."
-description.sl = "Spletna stran trgovine z zbirateljskimi kartami in namiznimi igrami Mana Oaza v Mariboru: koledar dogodkov, delovni čas in pot do trgovine, v ilustrirani oazi, kjer se znoči, ko nad trgovino zaide sonce."
+description.en = "Website for a card and tabletop game store in Maribor, with an illustrated oasis under the city’s real sky: it turns to night at that day’s actual sunset, and the moon hangs in its current phase."
+description.sl = "Spletna stran mariborske trgovine z zbirateljskimi kartami in namiznimi igrami, z ilustrirano oazo pod pravim mariborskim nebom: znoči se ob dejanski uri sončnega zahoda tistega dne, luna pa kaže svojo trenutno meno."
 languages = ["Python", "JavaScript"]
 tags = ["Website"]
 
