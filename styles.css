@@ -534,7 +534,7 @@ h2::before {
 }
 .refs dd { margin: 0; }
 
-/* --- Projects: the four strongest as cards, then a compact list --- */
+/* --- Projects: the first four as cards, then a compact list --- */
 .featured {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));

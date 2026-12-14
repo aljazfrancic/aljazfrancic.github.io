@@ -12,7 +12,7 @@
 
 # Last change to the content, for search engines (the sitemap and the structured data). Its
 # year is also the one in the footer's ©.
-updated = 2026-12-01
+updated = 2026-12-14
 
 [person]
 name = "Aljaž Frančič"
@@ -152,29 +152,20 @@ title = { en = "Erasmus+ student exchange", sl = "Študentska izmenjava Erasmus+
 org = { en = "Tampere University, Finland", sl = "Univerza v Tamperah, Finska" }
 year = 2015
 
-# Projects, ordered by how impressive they are, except that openDAQ leads. The first
-# four are the large cards; the rest make the compact list. Previews are SVGs in assets/projects/,
-# drawn in the site's dark palette (openDAQ, edh-deck-diff and mana-oaza in their own colours).
+# Projects, in the order they appear on the page (picked by hand). The first four are the large
+# cards; the rest make the compact list. Previews are SVGs in assets/projects/, drawn in the
+# site's dark palette (openDAQ, edh-deck-diff and mana-oaza in their own colours).
 # `languages` are the programming languages; `live` marks a demo, `status` a pulsing badge. A
 # `url` can be a pair when the project has a page in each language.
 
 [[projects]]
-title = "openDAQ"
-url = "https://opendaq.com/"
-image = "opendaq.svg"
-description.en = "openDAQ™ data acquisition SDK: cross-platform, multi-language DAQ interoperability."
-description.sl = "openDAQ™, razvojni komplet za zajem podatkov: medplatformska in večjezična interoperabilnost naprav za zajem podatkov."
-languages = ["C++", "Python", "C#"]
-tags = ["SDK"]
-
-[[projects]]
-title = "delta-stream"
-url = "https://github.com/aljazfrancic/delta-stream"
-image = "delta-stream.svg"
-description.en = "Pre-registered study of how residual-stream updates travel through depth in six language models: predictable, mostly by architecture, but not stationary across depth."
-description.sl = "Vnaprej registrirana študija o tem, kako potujejo posodobitve rezidualnega toka skozi globino šestih jezikovnih modelov: so napovedljive, večinoma zaradi arhitekture, a po globini niso stacionarne."
-languages = ["Python"]
-tags = ["Interpretability", "Paper"]
+title = "mana-oaza"
+url = { en = "https://mana-oaza.com/en/", sl = "https://mana-oaza.com/" }
+image = "mana-oaza.svg"
+description.en = "Website of Mana Oaza, a trading card and tabletop game store in Maribor: the event calendar, opening hours and directions, in an illustrated oasis where night falls when the sun sets over the store."
+description.sl = "Spletna stran trgovine z zbirateljskimi kartami in namiznimi igrami Mana Oaza v Mariboru: koledar dogodkov, delovni čas in pot do trgovine, v ilustrirani oazi, kjer se znoči, ko nad trgovino zaide sonce."
+languages = ["Python", "JavaScript"]
+tags = ["Website"]
 
 [[projects]]
 title = "edh-deck-diff"
@@ -187,13 +178,40 @@ tags = ["Web app"]
 status = "Public beta"
 
 [[projects]]
-title = "mana-oaza"
-url = { en = "https://mana-oaza.com/en/", sl = "https://mana-oaza.com/" }
-image = "mana-oaza.svg"
-description.en = "Website of Mana Oaza, a trading card and tabletop game store in Maribor: the event calendar, opening hours and directions, in an illustrated oasis where night falls when the sun sets over the store."
-description.sl = "Spletna stran trgovine z zbirateljskimi kartami in namiznimi igrami Mana Oaza v Mariboru: koledar dogodkov, delovni čas in pot do trgovine, v ilustrirani oazi, kjer se znoči, ko nad trgovino zaide sonce."
-languages = ["Python", "JavaScript"]
-tags = ["Website"]
+title = "delta-stream"
+url = "https://github.com/aljazfrancic/delta-stream"
+image = "delta-stream.svg"
+description.en = "Pre-registered study of how residual-stream updates travel through depth in six language models: predictable, mostly by architecture, but not stationary across depth."
+description.sl = "Vnaprej registrirana študija o tem, kako potujejo posodobitve rezidualnega toka skozi globino šestih jezikovnih modelov: so napovedljive, večinoma zaradi arhitekture, a po globini niso stacionarne."
+languages = ["Python"]
+tags = ["Interpretability", "Paper"]
+
+[[projects]]
+title = "openDAQ"
+url = "https://opendaq.com/"
+image = "opendaq.svg"
+description.en = "openDAQ™ data acquisition SDK: cross-platform, multi-language DAQ interoperability."
+description.sl = "openDAQ™, razvojni komplet za zajem podatkov: medplatformska in večjezična interoperabilnost naprav za zajem podatkov."
+languages = ["C++", "Python", "C#"]
+tags = ["SDK"]
+
+[[projects]]
+title = "myo-readings-dataset"
+url = "https://github.com/aljazfrancic/myo-readings-dataset"
+image = "myo-readings-dataset.svg"
+description.en = "Myo armband electromyography dataset of various hand gestures for machine learning."
+description.sl = "Zbirka elektromiografskih signalov različnih kretenj roke, posnetih z zapestnico Myo, za strojno učenje."
+languages = ["Python"]
+tags = ["Machine learning", "Electromyography", "Dataset"]
+
+[[projects]]
+title = "local-rag"
+url = "https://github.com/aljazfrancic/local-rag"
+image = "local-rag.svg"
+description.en = "Local RAG pipeline over Slovenian documents: Ollama + ChromaDB, zero frameworks. Every step explicit and readable."
+description.sl = "Lokalni cevovod RAG nad slovenskimi dokumenti: Ollama + ChromaDB, brez ogrodij. Vsak korak je ekspliciten in berljiv."
+languages = ["Python"]
+tags = ["Machine learning", "LLM", "RAG"]
 
 [[projects]]
 title = "myo-keras"
@@ -223,6 +241,15 @@ languages = ["Python"]
 tags = ["Machine learning"]
 
 [[projects]]
+title = "sudoku-solver"
+url = "https://github.com/aljazfrancic/sudoku-solver"
+image = "sudoku-solver.svg"
+description.en = "Find a sudoku in a photo, extract the grid, recognise the digits, solve, and overlay the solution on the image."
+description.sl = "Najde sudoku na fotografiji, izlušči mrežo, prepozna števke, ga reši in rešitev izriše na sliko."
+languages = ["Python"]
+tags = ["Computer vision"]
+
+[[projects]]
 title = "live-webcam-ascii-art"
 url = "https://aljazfrancic.github.io/live-webcam-ascii-art"
 image = "live-webcam-ascii-art.svg"
@@ -232,24 +259,6 @@ languages = ["JavaScript"]
 live = "Demo"
 
 [[projects]]
-title = "myo-readings-dataset"
-url = "https://github.com/aljazfrancic/myo-readings-dataset"
-image = "myo-readings-dataset.svg"
-description.en = "Myo armband electromyography dataset of various hand gestures for machine learning."
-description.sl = "Zbirka elektromiografskih signalov različnih kretenj roke, posnetih z zapestnico Myo, za strojno učenje."
-languages = ["Python"]
-tags = ["Machine learning", "Electromyography", "Dataset"]
-
-[[projects]]
-title = "local-rag"
-url = "https://github.com/aljazfrancic/local-rag"
-image = "local-rag.svg"
-description.en = "Local RAG pipeline over Slovenian documents: Ollama + ChromaDB, zero frameworks. Every step explicit and readable."
-description.sl = "Lokalni cevovod RAG nad slovenskimi dokumenti: Ollama + ChromaDB, brez ogrodij. Vsak korak je ekspliciten in berljiv."
-languages = ["Python"]
-tags = ["Machine learning", "LLM", "RAG"]
-
-[[projects]]
 title = "generative-art-gallery"
 url = "https://aljazfrancic.github.io/generative-art-gallery"
 image = "generative-art-gallery.svg"
@@ -257,24 +266,6 @@ description.en = "Interactive gallery of generative art algorithms drawn live wi
 description.sl = "Interaktivna galerija algoritmov generativne umetnosti, ki s p5.js rišejo v živo: tokovna polja, fraktali, Mandelbrotova množica, reakcijsko-difuzijski vzorci in še več."
 languages = ["JavaScript"]
 live = "Demo"
-
-[[projects]]
-title = "ev3-myo"
-url = "https://github.com/aljazfrancic/ev3-myo"
-image = "ev3-myo.svg"
-description.en = "LEGO Mindstorms EV3 TRACK3R control using the Myo armband and a neural network for gesture recognition."
-description.sl = "Krmiljenje robota LEGO Mindstorms EV3 TRACK3R z zapestnico Myo in nevronsko mrežo za prepoznavo kretenj."
-languages = ["Java", "Python"]
-tags = ["Machine learning", "Electromyography", "LEGO"]
-
-[[projects]]
-title = "sudoku-solver"
-url = "https://github.com/aljazfrancic/sudoku-solver"
-image = "sudoku-solver.svg"
-description.en = "Find a sudoku in a photo, extract the grid, recognise the digits, solve, and overlay the solution on the image."
-description.sl = "Najde sudoku na fotografiji, izlušči mrežo, prepozna števke, ga reši in rešitev izriše na sliko."
-languages = ["Python"]
-tags = ["Computer vision"]
 
 [[projects]]
 title = "weight-logger"
@@ -295,22 +286,13 @@ languages = ["Python"]
 tags = ["Live charts"]
 
 [[projects]]
-title = "slo-tech-monitor"
-url = "https://github.com/aljazfrancic/slo-tech-monitor"
-image = "slo-tech-monitor.svg"
-description.en = "Monitor for new job postings on slo-tech.com/delo."
-description.sl = "Spremljanje novih zaposlitvenih oglasov na slo-tech.com/delo."
-languages = ["Python"]
-tags = ["Monitoring"]
-
-[[projects]]
-title = "8d-audio-homebrew"
-url = "https://github.com/aljazfrancic/8d-audio-homebrew"
-image = "8d-audio-homebrew.svg"
-description.en = "Converts a regular wav file into an 8d audio wav file."
-description.sl = "Pretvori običajno datoteko wav v datoteko wav z 8d zvokom."
-languages = ["Python"]
-tags = ["Audio"]
+title = "ev3-myo"
+url = "https://github.com/aljazfrancic/ev3-myo"
+image = "ev3-myo.svg"
+description.en = "LEGO Mindstorms EV3 TRACK3R control using the Myo armband and a neural network for gesture recognition."
+description.sl = "Krmiljenje robota LEGO Mindstorms EV3 TRACK3R z zapestnico Myo in nevronsko mrežo za prepoznavo kretenj."
+languages = ["Java", "Python"]
+tags = ["Machine learning", "Electromyography", "LEGO"]
 
 # The delta-stream paper and its code, described for search engines (structured data only; the
 # page links the paper from Experience).
@@ -336,7 +318,6 @@ licenses = ["https://opensource.org/license/mit", "https://creativecommons.org/l
 # list of what's missing when a new term has no entry here.
 [glossary]
 "Android" = "Android"
-"Audio" = "Zvok"
 "C++" = "C++"
 "Computer vision" = "Računalniški vid"
 "Data acquisition" = "Zajem podatkov"
@@ -352,7 +333,6 @@ licenses = ["https://opensource.org/license/mit", "https://creativecommons.org/l
 "LLM" = "LLM"
 "Machine learning" = "Strojno učenje"
 "Mechanistic interpretability" = "Mehanistična interpretabilnost"
-"Monitoring" = "Spremljanje"
 "Paper" = "Članek"
 "Public beta" = "Javna beta"
 "Python" = "Python"
