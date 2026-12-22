@@ -186,13 +186,13 @@ tags = ["Web app"]
 status = "Public beta"
 
 [[projects]]
-title = "delta-stream"
-url = "https://github.com/aljazfrancic/delta-stream"
-image = "delta-stream.svg"
-description.en = "Pre-registered study of how residual-stream updates travel through depth in six language models: predictable, mostly by architecture, but not stationary across depth."
-description.sl = "Vnaprej registrirana študija o tem, kako potujejo posodobitve rezidualnega toka skozi globino šestih jezikovnih modelov: so napovedljive, večinoma zaradi arhitekture, a po globini niso stacionarne."
+title = "myo-readings-dataset"
+url = "https://github.com/aljazfrancic/myo-readings-dataset"
+image = "myo-readings-dataset.svg"
+description.en = "Myo armband electromyography dataset of various hand gestures for machine learning."
+description.sl = "Zbirka elektromiografskih signalov različnih kretenj roke, posnetih z zapestnico Myo, za strojno učenje."
 languages = ["Python"]
-tags = ["Interpretability", "Paper"]
+tags = ["Machine learning", "Electromyography", "Dataset"]
 
 [[projects]]
 title = "openDAQ"
@@ -202,15 +202,6 @@ description.en = "openDAQ™ data acquisition SDK: cross-platform, multi-languag
 description.sl = "openDAQ™, razvojni komplet za zajem podatkov: medplatformska in večjezična interoperabilnost naprav za zajem podatkov."
 languages = ["C++", "Python", "C#"]
 tags = ["SDK"]
-
-[[projects]]
-title = "myo-readings-dataset"
-url = "https://github.com/aljazfrancic/myo-readings-dataset"
-image = "myo-readings-dataset.svg"
-description.en = "Myo armband electromyography dataset of various hand gestures for machine learning."
-description.sl = "Zbirka elektromiografskih signalov različnih kretenj roke, posnetih z zapestnico Myo, za strojno učenje."
-languages = ["Python"]
-tags = ["Machine learning", "Electromyography", "Dataset"]
 
 [[projects]]
 title = "ev3-myo"
@@ -333,7 +324,6 @@ licenses = ["https://opensource.org/license/mit", "https://creativecommons.org/l
 "Demo" = "Demo"
 "Electromyography" = "Elektromiografija"
 "Information extraction" = "Izločanje informacij"
-"Interpretability" = "Interpretabilnost"
 "Kotlin" = "Kotlin"
 "Large language models" = "Veliki jezikovni modeli"
 "LEGO" = "LEGO"
@@ -341,7 +331,6 @@ licenses = ["https://opensource.org/license/mit", "https://creativecommons.org/l
 "LLM" = "LLM"
 "Machine learning" = "Strojno učenje"
 "Mechanistic interpretability" = "Mehanistična interpretabilnost"
-"Paper" = "Članek"
 "Public beta" = "Javna beta"
 "Python" = "Python"
 "PyTorch" = "PyTorch"
