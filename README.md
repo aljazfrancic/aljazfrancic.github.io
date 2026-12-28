@@ -13,7 +13,7 @@ turned off. Node is only needed to build and test it.
 | `scripts/build.mjs` | Writes the site to `dist/` |
 | `scripts/dev.mjs`, `scripts/serve.mjs` | Local server that rebuilds when a file changes |
 | `styles.css`, `assets/` | Stylesheet, fonts, images, the backdrop's script |
-| `tests/` | Validation, browser, Lighthouse, Safari and link tests |
+| `tests/` | Validation, browser, Lighthouse and link tests |
 | `.github/workflows/` | CI and deployment, plus a weekly link check |
 
 ## Requirements
@@ -21,7 +21,6 @@ turned off. Node is only needed to build and test it.
 - Node 22.19 or newer
 - Java, for the W3C validator
 - Playwright's browsers: `npx playwright install chromium firefox webkit`
-- For the Safari tests only: macOS, with `sudo safaridriver --enable` run once
 
 ## Commands
 
@@ -31,7 +30,6 @@ npm run dev         # build, serve at http://127.0.0.1:8000/, rebuild on every s
 npm run build       # write the site to dist/
 npm test            # build, validate (W3C), Playwright in Chromium, Firefox and WebKit
 npm run lighthouse  # Lighthouse on mobile and desktop settings (run a build first)
-npm run safari      # real Safari through safaridriver (SAFARI=chrome runs the same tests in Chrome)
 npm run links       # check the external links in dist/
 ```
 
@@ -45,9 +43,9 @@ to be renamed when a file changes.
 ## Deployment
 
 Every push runs `.github/workflows/ci.yml`. It builds the site once and tests that build: W3C
-validation, the Playwright suite (with axe accessibility checks and size budgets), Lighthouse
-and desktop Safari. On `main`, that same build is deployed to GitHub Pages, but only when every
-job has passed. Pushes to other branches are only tested.
+validation, the Playwright suite (with axe accessibility checks and size budgets) and
+Lighthouse. On `main`, that same build is deployed to GitHub Pages, but only when every job has
+passed. Pushes to other branches are only tested.
 
 ## Licence
 

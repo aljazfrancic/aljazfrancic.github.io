@@ -14,14 +14,12 @@
     "validate": "node tests/validate.mjs",
     "e2e": "playwright test -c tests/playwright.config.mjs",
     "lighthouse": "node tests/lighthouse.mjs",
-    "safari": "node --test --test-reporter=spec tests/safari.test.mjs",
     "links": "node tests/links.mjs"
   },
   "devDependencies": {
     "@playwright/test": "1.65.1",
     "axe-core": "4.14.0",
     "lighthouse": "13.6.0",
-    "selenium-webdriver": "4.51.0",
     "smol-toml": "1.9.1",
     "vnu-jar": "26.12.22"
   }

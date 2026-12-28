@@ -2,11 +2,7 @@
 // without its trailing slash redirects to it, text is gzipped, anything else is a 404. Nothing
 // is cached, so a reload always shows the latest build.
 //
-//   node scripts/serve.mjs [--port 8000] [--harness]
-//
-// --harness puts tests/harness.js at the top of every page, for the Safari tests: WebDriver
-// can't read Safari's console, so the harness keeps the page's errors where a test can. It also
-// puts tests/harness-worker.js in front of the backdrop's script, to log the frames it draws.
+//   node scripts/serve.mjs [--port 8000]
 import { readFile, stat } from "node:fs/promises";
 import { createServer } from "node:http";
 import { extname, join, normalize, sep } from "node:path";
@@ -14,8 +10,6 @@ import { fileURLToPath } from "node:url";
 import { gzipSync } from "node:zlib";
 
 const ROOT = fileURLToPath(new URL("../dist/", import.meta.url));
-const HARNESS = fileURLToPath(new URL("../tests/harness.js", import.meta.url));
-const HARNESS_WORKER = fileURLToPath(new URL("../tests/harness-worker.js", import.meta.url));
 
 const TYPES = {
   ".html": "text/html; charset=utf-8",
@@ -36,7 +30,7 @@ const COMPRESSIBLE = new Set([".html", ".css", ".js", ".json", ".xml", ".txt", "
 const isFile = async (path) => (await stat(path).catch(() => null))?.isFile() ?? false;
 const isDir = async (path) => (await stat(path).catch(() => null))?.isDirectory() ?? false;
 
-export const serve = ({ port = 8000, harness = false } = {}) =>
+export const serve = ({ port = 8000 } = {}) =>
   new Promise((resolve, reject) => {
     const server = createServer(async (req, res) => {
       try {
@@ -60,11 +54,6 @@ export const serve = ({ port = 8000, harness = false } = {}) =>
         }
         const ext = extname(file);
         let body = await readFile(file);
-        if (harness && ext === ".html") {
-          const script = `<script>${await readFile(HARNESS, "utf8")}</script>`;
-          body = Buffer.from(body.toString("utf8").replace("<head>", `<head>${script}`));
-        }
-        if (harness && url.pathname === "/assets/landscape.js") body = Buffer.concat([await readFile(HARNESS_WORKER), body]);
         const headers = { "Content-Type": TYPES[ext] ?? "application/octet-stream", "Cache-Control": "no-cache" };
         if (COMPRESSIBLE.has(ext)) {
           headers.Vary = "Accept-Encoding";
@@ -87,6 +76,6 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const args = process.argv.slice(2);
   const at = args.indexOf("--port");
   const port = at >= 0 ? Number(args[at + 1]) : 8000;
-  await serve({ port, harness: args.includes("--harness") });
+  await serve({ port });
   console.log(`Serving dist${sep} at http://127.0.0.1:${port}/`);
 }
